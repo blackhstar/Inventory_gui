@@ -1,0 +1,12 @@
+# Entornos virtuales
+env/
+venv/
+.env
+
+# Python basura
+__pycache__/
+*.py[cod]
+
+# Datos locales
+data/*.csv
+data/*.json
